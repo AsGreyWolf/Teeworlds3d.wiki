@@ -2,7 +2,7 @@
 
 * Open compile.bat with any text editor and change `@call` on the top of the file.
 * Start compile.bat
-* If there is some errors about glew32s.lib, copy glew32s.lib from `C:\Teeworlds3d\other\glew\lib` folder to `obj/` folder and retry
+* If there is some errors about glew32s.lib, copy glew32s.lib from `other/glew/lib` folder to `obj/` folder and retry
 * Copy all DLLs from `other/` folder to the current folder
 
 # Building for Linux
