@@ -7,6 +7,6 @@
 
 # Building for Linux
 
-* Install g++ sdl2-dev sdl2-image-dev sdl2-ttf-dev glew-dev (`sudo apt-get install g++ sdl2-dev sdl2-image-dev sdl2-ttf-dev glew-dev`)
+* Install g++ sdl2-dev sdl2-image-dev sdl2-ttf-dev glew-dev (`sudo apt-get install g++ libsdl2-dev libsdl2-image-dev libsdl2-ttf-dev libglew-dev`)
 * Change directory to the source directory
 * Run `./compile.sh`
